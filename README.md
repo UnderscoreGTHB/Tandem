@@ -44,7 +44,7 @@ Tandem handles the steps for you, depending on the permissions you grant and the
 
 ## Installation
 
-1. [**Download Tandem.dmg**](https://github.com/TON_PSEUDO/TON_REPO/releases/latest/download/Tandem.dmg)
+1. [**Download Tandem.dmg**]([https://github.com/TON_PSEUDO/TON_REPO/releases/latest/download/Tandem.dmg](https://github.com/UnderscoreGTHB/Tandem/blob/main/Tandem.dmg))
 2. Open the `.dmg` file
 3. Drag **Tandem** into your **Applications** folder
 4. Launch it and connect your favorite AI provider
