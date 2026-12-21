@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" width="140" alt="Tandem icon" />
+<img src="Tandem-Icon.png" width="140" alt="Tandem icon" />
 
 # Tandem
 
