@@ -1,51 +1,68 @@
+<div align="center">
+
+<img src="https://tandem.dropsnet.com/icon.png" width="120" alt="Tandem icon" />
+
 # Tandem
 
-Tandem is a macOS AI assistant inspired by SkyDive, featuring an
-Apple-inspired design. Connect ChatGPT, Gemini, or local AI models, then
-choose between Guided Mode, where AI walks you through tasks, and
-Autonomous Mode, where it carries them out for you.
+**Your AI assistant, your way.**
 
-## Overview
+A native macOS assistant that brings ChatGPT, Gemini and local models together in one Apple-inspired interface.
 
-Tandem is an AI assistant for macOS designed to bring multiple AI models
-and providers together in a single native interface inspired by Apple's
-design language.
+<br />
 
-The goal: help you get things done on your Mac, with the level of
-control that works best for you.
+<a href="https://github.com/TON_PSEUDO/TON_REPO/releases/latest/download/Tandem.dmg">
+  <img src="https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download Tandem for macOS" height="48" />
+</a>
+
+<br /><br />
+
+![Platform](https://img.shields.io/badge/platform-macOS-lightgrey?style=flat-square&logo=apple)
+![Release](https://img.shields.io/github/v/release/TON_PSEUDO/TON_REPO?style=flat-square)
+![Downloads](https://img.shields.io/github/downloads/TON_PSEUDO/TON_REPO/total?style=flat-square)
+![License](https://img.shields.io/github/license/TON_PSEUDO/TON_REPO?style=flat-square)
+
+[Website](https://tandem.dropsnet.com) · [Releases](https://github.com/TON_PSEUDO/TON_REPO/releases) · [Report a bug](https://github.com/TON_PSEUDO/TON_REPO/issues)
+
+</div>
+
+---
 
 ## Features
 
--   **Multiple AI providers**: Connect services such as ChatGPT and
-    Gemini.
--   **Local models**: Run AI models directly on your Mac, including
-    through Ollama.
--   **Guided Mode**: The assistant walks you through tasks step by step
-    while you perform the actions.
--   **Autonomous Mode**: The assistant carries out tasks for you when
-    you authorize it.
--   **macOS experience**: An interface designed to fit naturally into
-    the Apple ecosystem.
+| Feature | Description |
+|---|---|
+| **Multiple AI providers** | Connect ChatGPT, Gemini and more. |
+| **Local models** | Run AI directly on your Mac, including through Ollama. |
+| **Guided Mode** | The assistant walks you through each task while you stay in control. |
+| **Autonomous Mode** | The assistant carries out tasks for you, once you authorize it. |
+| **Made for macOS** | A clean interface that fits naturally into the Apple ecosystem. |
 
-## The Two Modes
+## Two ways to work
 
 ### Guided Mode
-
-Tandem tells you what to do and guides you through each step of the
-task. You stay in control of the actions.
+Tandem tells you what to do and guides you step by step. **You perform the actions, you stay in control.**
 
 ### Autonomous Mode
+Tandem handles the steps for you, depending on the permissions you grant and the capabilities available.
 
-Tandem can handle the steps required to complete a task, depending on
-the permissions granted and the capabilities available.
+## Installation
+
+1. [**Download Tandem.dmg**](https://github.com/TON_PSEUDO/TON_REPO/releases/latest/download/Tandem.dmg)
+2. Open the `.dmg` file
+3. Drag **Tandem** into your **Applications** folder
+4. Launch it and connect your favorite AI provider
+
+> [!NOTE]
+> If macOS says the app can't be opened, right-click **Tandem** → **Open** → **Open** to confirm.
 
 ## Goal
 
-Bring together the power of different AI models, the flexibility of
-local execution, and computer control in one simple, consistent macOS
-application.
+Bring together the power of different AI models, the flexibility of local execution, and computer control in one simple, consistent macOS app.
 
-------------------------------------------------------------------------
+---
 
-*Tandem --- your AI assistant, your way.*
+<div align="center">
 
+*Tandem — your AI assistant, your way.*
+
+</div>
