@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://tandem.dropsnet.com/icon.png" width="120" alt="Tandem icon" />
+<img src="assets/icon.png" width="140" alt="Tandem icon" />
 
 # Tandem
 
@@ -17,9 +17,6 @@ A native macOS assistant that brings ChatGPT, Gemini and local models together i
 <br /><br />
 
 ![Platform](https://img.shields.io/badge/platform-macOS-lightgrey?style=flat-square&logo=apple)
-![Release](https://img.shields.io/github/v/release/TON_PSEUDO/TON_REPO?style=flat-square)
-![Downloads](https://img.shields.io/github/downloads/TON_PSEUDO/TON_REPO/total?style=flat-square)
-![License](https://img.shields.io/github/license/TON_PSEUDO/TON_REPO?style=flat-square)
 
 [Website](https://tandem.dropsnet.com) · [Releases](https://github.com/TON_PSEUDO/TON_REPO/releases) · [Report a bug](https://github.com/TON_PSEUDO/TON_REPO/issues)
 
